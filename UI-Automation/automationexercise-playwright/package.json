@@ -5,7 +5,7 @@
   "description": "Standalone Playwright UI automation for Automation Exercise",
   "type": "commonjs",
   "scripts": {
-    "test": "playwright test",
+    "test": "playwright test --grep-invert \"@known-bug|@seed\"",
     "test:headed": "playwright test --headed",
     "test:known-bugs": "playwright test --config=playwright.known-bugs.config.js"
   },
